@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:5000/api";
-
+const API_URL = "https://leaf-ai-rag-assistant.onrender.com/api";
 export const checkBackend = async () => {
   const response = await fetch(`${API_URL}/health`);
   return response.json();
